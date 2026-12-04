@@ -1,10 +1,8 @@
 # 🛡️ Hirely – Fake Job Posting Detection System
 
-\<p align="center">   \<strong>🔍 Detect Fake Jobs. 💼 Find Safer Opportunities.\</strong> \</p>
+**🔍 Detect Fake Jobs. 💼 Find Safer Opportunities.**
 
-\<p align="center">   An AI-powered platform designed to identify fraudulent job postings using Machine Learning and intelligent risk analysis. \</p>
-
-\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white))   ![FastAPI]\([https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white))   ![React]\([https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB))   ![Machine Learning]\([https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge))   ![Chrome Extension]\([https://img.shields.io/badge/Chrome%20Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Chrome%20Extension-4285F4?style=for-the-badge\&logo=googlechrome\&logoColor=white)) \</p>
+An AI-powered platform designed to identify potentially fraudulent job postings using Machine Learning and intelligent risk analysis.
 
 ---
 
@@ -28,14 +26,14 @@ With its integrated Chrome browser extension, users can analyze job postings dir
 
 ## 🧰 Tech Stack
 
-| Category          | Technologies                                   |
-| ----------------- | ---------------------------------------------- |
-| Backend           | Python, FastAPI                                |
-| Frontend          | React, JavaScript, Vite                        |
-| Machine Learning  | Scikit-learn, TF-IDF                           |
-| ML Algorithms     | Logistic Regression, Linear SVM, Random Forest |
-| Database          | SQLite, SQLAlchemy                             |
-| Browser Extension | Chrome Extension Manifest V3                   |
+| Category | Technologies |
+|---|---|
+| Backend | Python, FastAPI |
+| Frontend | React, JavaScript, Vite |
+| Machine Learning | Scikit-learn, TF-IDF |
+| ML Algorithms | Logistic Regression, Linear SVM, Random Forest |
+| Database | SQLite, SQLAlchemy |
+| Browser Extension | Chrome Extension Manifest V3 |
 
 ## 🧠 How It Works
 
@@ -90,6 +88,4 @@ To help job seekers make more informed decisions by using AI and Machine Learnin
 
 ---
 
-\<p align="center">
-&#x20; 💙 \<strong>Hirely – Making Job Hunting Smarter and Safer!\</strong> 💙
-\</p>
+💙 **Hirely – Making Job Hunting Smarter and Safer!** 💙
